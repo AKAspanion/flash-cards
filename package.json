@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@mdi/font": "^7.4.47",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "firebase": "^13.3.0",
     "markdown-it": "^14.3.3",
     "pinia": "^4.1.0",
